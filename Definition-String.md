@@ -5,7 +5,7 @@ The definition string is a way to create a simple substitution in your Qemmet st
 
 As you can see from the syntax, the definition string can consist of one or multiple definitions. Since it evaluates from left to right, it can be used as an alternative way of the repeat syntax. The `name` can also be the same as the available gates as it gets substitute before the gate evaluation. Although the definition string will be executed after the string preprocessors, the string preprocessors are applied to the whole string which includes this part; you don't have to worry about your syntax sugars. However, this can lead to unintentional side effects if the name includes a trailing number, so it's advised not to include any number after the `name` even if it's perfectly fine.
 
-### Definition String Examples
+## Definition String Examples
 ```
 ;;a;a=xhx // ;;xhx
 ;;htesty;test=zz // ;;hzzy
