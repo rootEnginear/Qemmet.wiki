@@ -1,4 +1,4 @@
-The string preprocessors are a small Qemmet-string transformer for ease of development. These preprocessors are totally optional for your Qemmet string, but can improve the development time considerably. Qemmet includes 3 string preprocessors:
+The string preprocessors are a transformer that will transform the whole Qemmet string if a particular syntax is found. These syntaxes are totally optional for your Qemmet string, but can improve the ease of development and your development time considerably. Qemmet includes 3 string preprocessors:
 1. String Repeat Syntax
 2. Character Repeat Syntax
 3. and Range Syntax
