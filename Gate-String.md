@@ -82,3 +82,25 @@ Yub, you just join them together without any spaces. Because the pattern is very
 ## Notes
 - For ease of human counting, **the register starts from 1 by default, not 0**. However, you can change them by using [the option](https://github.com/rootEnginear/Qemmet/wiki/Qemmet-String-Options).
 - Currently this is only a parser, not a syntax checker, so **please check the syntax again by yourself**.
+
+## Examples
+* `x`: Apply the X gate to all qubits.
+* `x12`: Apply the X gate to qubit 1 and 2.
+* `x12 10`: Apply the X gate to qubit 12 and 10.
+* `x 12`: Apply the X gate to qubit 12.
+* `cx`: Apply the CX gate to qubit 1 and 2, where 1 is the control and 2 is the target.
+* `ccx`: Apply the CX gate to qubit 1, 2, and 3, where 1 and 2 is the control and 3 is the target.
+* `cx34`: Apply the CX gate to qubit 3 and 4, where 3 is the control and 4 is the target.
+* `cx 10 1`: Apply the CX gate to qubit 10 and 1, where 10 is the control and 1 is the target.
+* `cccccx1-6`: Apply the CCCCCX gate from qubit 1 to 6 where qubit 1 to 5 are the controls and 6 is the target.
+* `cccx12 1 11 9`: Apply the CCCX gate to qubit 12, 1, 11 and 9 where 12, 1, and 11 are the controls and 9 is the target.
+* `rz[pi]1`: Apply rotation about Z gate to qubit 1 with a theta of pi
+* `crz[pi]12`: Apply controlled rotation about Z gate to quantum register 1 and 2, where 1 is the control and 2 is the target with a theta of pi.
+* `cu3[pi,,]34`: Apply controlled U3 gate to qubit 3 and 4, where 3 is the control and 4 is the target with values of theta, phi, and lambda of pi, 0, and 0\.
+* `u2[,pi]`: Apply U2 gate to all qubits with a theta and phi of 0 and pi
+* `x12h`: Apply the X gate to qubit 1 and 2, then apply the H gate to all qubits.
+* `hx12`: Apply the H gate to all qubits, then apply the X gate to qubit 1 and 2.
+* `'hx*2'*3`: Expand into `hxxhxxhxx`.
+* `c*10x`: Expand into `ccccccccccx`. That was absurdly large multi-control X gate.
+* `x2-5`: Apply the X gate from qubit 2 to 5 (`x2 3 4 5`).
+* `cccx7-4`: Apply the CCCX gate from qubit 7 to 4 where qubit 7 to 5 are the controls and qubit 4 is the target (`cccx7 6 5 4`).
