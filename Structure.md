@@ -10,8 +10,9 @@ A Qemmet string consists of 5 parts:
   ```
   <[control_string]<gate_name>[[[params][,[params]]...]][qubits]>...
   ```
-- `definition_string` is an optional string for specifying any substitutions in `gate_string`. It defaults to `''`.
-- `options` is an optional string for specifying any options. It defaults to `''`.
+  For further information, please see the [gate string](https://github.com/rootEnginear/Qemmet/wiki/Gate-String) page.
+- `definition_string` is an optional string for specifying any substitutions in `gate_string`. It defaults to `''`. For further information, please see the [definition string](https://github.com/rootEnginear/Qemmet/wiki/Definition-String) page.
+- `options` is an optional string for specifying any options. It defaults to `''`. For further information, please see the [Qemmet string options](https://github.com/rootEnginear/Qemmet/wiki/Qemmet-String-Options) page.
 
 All of the parts are separated with `;`.
 
