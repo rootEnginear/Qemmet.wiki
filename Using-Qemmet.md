@@ -1,4 +1,4 @@
-You can download the compiled build in the `build` folder. You will required to import the parser and (at least) one translator as modules inside your HTML file. You can include them in your project like this:
+You can download the compiled build in the `build` folder. You will required to import the parser and (at least) one translator as modules into your HTML file like this:
 
 ```html
 <script type="module">
@@ -13,13 +13,13 @@ First, you need to parse a Qemmet string by using the function `parseQemmetStrin
 const parsed_qemmet = parseQemmetString("2;;h1cx");
 ```
 
-After parsing, you can translate the output into the target language by using the function from the translating module.
+After the parsing, you can translate the output into the target language by using the function `translateQemmetString(parsed_qemmet)` from the translating module.
 
 ```js
 const output = translateQemmetString(parsed_qemmet);
 ```
 
-If you have multiple translating modules, you can rename them to differentiate the languages
+If you have multiple translating modules, you can rename each of them to differentiate the languages.
 
 ```js
 import { translateQemmetString as getQiskitString } from 'translators/qiskit.js';
