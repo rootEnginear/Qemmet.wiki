@@ -1,1 +1,1 @@
-> Copyright © 2021 [rootEnginear](https://github.com/rootEnginear) All right reserved.
+Copyright © 2021 [rootEnginear](https://github.com/rootEnginear) All right reserved.
