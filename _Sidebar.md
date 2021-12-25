@@ -20,3 +20,4 @@
 * [BitSafe](https://github.com/rootEnginear/Qemmet/wiki/BitSafe)
 * [Qemmet String Options](https://github.com/rootEnginear/Qemmet/wiki/Qemmet-String-Options)
 * [Example Circuits](https://github.com/rootEnginear/Qemmet/wiki/Example-Circuits)
+* [Using Qemmet](https://github.com/rootEnginear/Qemmet/wiki/Using-Qemmet)
