@@ -7,3 +7,6 @@ This implementation can also help minimize some circuits that might contain a ra
 
 ## ParamSafe
 This mechanism will ensure that every gate is having a correct amount of parameters. If the gate doesn't required any, it removes them. If the parameters are not enough for the gate, it fills them with `'0'` until they are enough. If the parameters are too much, it removes the excess.
+
+## InstructionSafe
+This mechanism will prevent any instruction from having any controls on it.
