@@ -17,7 +17,7 @@
   * [Notes](https://github.com/rootEnginear/Qemmet/wiki/Gate-String#notes)
   * [Examples](https://github.com/rootEnginear/Qemmet/wiki/Gate-String#examples)
 * [Available Gates & Instructions](https://github.com/rootEnginear/Qemmet/wiki/Available-Gates-&-Instructions)
-* [BitSafe](https://github.com/rootEnginear/Qemmet/wiki/BitSafe)
+* [Failsafe Mechanisms](https://github.com/rootEnginear/Qemmet/wiki/Failsafe-Mechanisms)
 * [Qemmet String Options](https://github.com/rootEnginear/Qemmet/wiki/Qemmet-String-Options)
 * [Example Circuits](https://github.com/rootEnginear/Qemmet/wiki/Example-Circuits)
 * [Using Qemmet](https://github.com/rootEnginear/Qemmet/wiki/Using-Qemmet)
