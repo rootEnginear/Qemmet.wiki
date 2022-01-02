@@ -1,5 +1,5 @@
 * `2;;h1cx`: Bell's state.
-* `;1;hm`: 1-bit randomizer.
+* `;;hm`: 1-bit randomizer.
 * `4;3;x4h'ccx134h1-3x1-3ccz1-3x1-3h1-3'*2m1-3`: Grover's search.
 * `3;;x4hh4'ccx134hxcczxh'*2m`: Same Grover's search as above, just shorter by using BitSafe.
 * `3;;h2cx23cxh1m12cx23cz13`: Quantum teleportation.
