@@ -19,7 +19,9 @@ rx[pi]
 u2[euler,]
 u3[,pi/2,]
 ```
-A lone parameterized gate acts the same as the previous example. It just have a parameter entered in a pair of brackets. If your gate requires more than one parameter, you separate them with commas. If a comma is adjacent to the other one, being the first, or the last, 0 will be filled accordingly. For example: `[]` is equal to `[0]`, `[,]` is equal to `[0,0]`, `[,,]` is equal to `[0,0,0]`. There are 2 constants supported: `pi` and `euler` (I imported them from numpy).
+A lone parameterized gate acts the same as the previous example. It just have a parameter entered in a pair of brackets. If your gate requires more than one parameter, you separate them with commas. If a comma is adjacent to the other one, being the first, or the last, 0 will be filled accordingly. For example: `[]` is equal to `[0]`, `[,]` is equal to `[0,0]`, `[,,]` is equal to `[0,0,0]`. There are 2 constants supported: `pi` and `euler` (I imported them from numpy). Basic arithmetic operators which are `+`, `-`, `*`, and `/` are also allowed.
+
+tl;dr: Numbers, spaces, `,`, `pi`, `euler`, `+`, `-`, `*`, and `/` are allowed inside `[...]`
 
 ## Controlled Gate
 ```
