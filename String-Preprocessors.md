@@ -27,7 +27,7 @@ The character repeat syntax allows you to repeat a character by this syntax:
 <character>*<repeat_number>
 ```
 
-The syntax will repeat a single character in front of an `*` by the number of `repeat_number` section. The `character` can be any character includes the `*` itself, since it's currently not useful in any cases. After the execution, if any `*` is present, the preprocessor will remove them.
+The syntax will repeat a single character in front of an `*` by the number of `repeat_number` section. The `character` can be any character includes the `*` itself, since it's currently not useful in any cases. After the execution, if any `*` is present, the preprocessor will remove them *except* `*` found in `[...]` to preserve the calculation (in the other word, no repeat syntax for parameters, sorry!).
 
 ### Character Repeat Syntax Examples
 ```
