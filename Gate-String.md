@@ -82,7 +82,7 @@ Yub, you just join them together without any spaces. Because the pattern is very
     - It will considered as "seperated qubits". Eg: `x12 3` means apply the `x` gate to qubit 12 and 3.
 
 ## Notes
-- For ease of human counting, **the register starts from 1 by default, not 0**. However, you can change them by using [the option](https://github.com/rootEnginear/Qemmet/wiki/Qemmet-String-Options).
+- For ease of human counting, **the register starts from 1 by default, not 0**. However, you can change them by using [the option](https://github.com/rootEnginear/Qemmet/wiki/Option-String).
 - Currently this is only a parser, not a syntax checker, so **please check the syntax again by yourself**.
 
 ## Examples
