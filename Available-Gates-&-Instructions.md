@@ -16,5 +16,6 @@
 * `u3[theta, phi, lambda]`: U3 gate
 * `i`: Identity gate
 * `sw`: Swap gate
+* `r`: Reset instruction
 * `b`: Barrier instruction
 * `m`: Measure instruction
