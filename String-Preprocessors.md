@@ -67,6 +67,3 @@ Please note that the range syntax will be executed the last of all preprocessors
 'x1'*3-5 // x1x1x1-5 -> x1x1x1 2 3 4 5
 'x1-5'*3 // x1x1x1-5 -> x1 2 3 4 5x1 2 3 4 5x1 2 3 4 5
 ```
-
-## Measurement Arrow Syntax
-Please see [Measurement Arrow Syntax](https://github.com/rootEnginear/Qemmet/wiki/Measurement-Instruction#measurement-arrow-syntax) section in Measurement Instruction page.
