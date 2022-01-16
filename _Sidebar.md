@@ -19,7 +19,7 @@
 * [Measurement Instruction](https://github.com/rootEnginear/Qemmet/wiki/Measurement-Instruction)
   * [Specifying Bit](https://github.com/rootEnginear/Qemmet/wiki/Measurement-Instruction#specifying-bit)
 * [Classical Condition](https://github.com/rootEnginear/Qemmet/wiki/Classical-Condition)
-  * [Technical Implementation of Qiskit](https://github.com/rootEnginear/Qemmet/wiki/Classical-Condition#technical-implementation-of-qiskit)
+  * [Technical Complication of Qiskit](https://github.com/rootEnginear/Qemmet/wiki/Classical-Condition#technical-complication-of-qiskit)
 * [Available Gates & Instructions](https://github.com/rootEnginear/Qemmet/wiki/Available-Gates-&-Instructions)
 * [Failsafe Mechanisms](https://github.com/rootEnginear/Qemmet/wiki/Failsafe-Mechanisms)
 * [Option String](https://github.com/rootEnginear/Qemmet/wiki/Option-String)
