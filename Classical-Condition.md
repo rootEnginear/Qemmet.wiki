@@ -45,7 +45,7 @@ Yes! It'll apply a phase gate (with a phase of <code>pi/2</code>) to qubit 9 and
 
 Congrats, now you know how to apply a classical condition!
 
-## Technical Implementation of Qiskit
+## Technical Complication of Qiskit
 
 > "ughhh, wtf is this, help me."
 > 
