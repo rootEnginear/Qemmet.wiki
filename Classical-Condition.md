@@ -56,8 +56,7 @@ In OpenQASM3, the `if` condition can be use to check each bit freely (For more i
 So, when translating into Qiskit, the condition will expand to every bit (as a skip), then find every condition possible (permutation). If you check the [playground page](https://rootenginear.github.io/Qemmet/), the quantum teleportation with classical condition will yield the following code:
 
 ```python3
-# Skip unnecessary things ¯\_(ツ)_/¯
-
+# ... skip unnecessary things
 qc.x(2).c_if(cr, 2)
 qc.x(2).c_if(cr, 3)
 qc.z(2).c_if(cr, 1)
