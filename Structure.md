@@ -19,33 +19,4 @@ All of the parts are separated with `;`.
 ## Processing Pipeline
 After a Qemmet string has entered the parser, the parser will transform the string as shown as below.
 
-```mermaid
-flowchart LR
-    00[/qemmet_string/]
-
-    10[[expandStringRepeatSyntax]]
-    11[[expandCharRepeatSyntax]]
-    12[[expandRangeSyntax]]
-
-    20[[substituteDefinition]]
-    
-    30[[tokenizeGateString]]
-    31[[parseGateToken]]
-    39[Failsafe Mechanisms]
-
-    99[/parsed_qemmet_object/]
-
-    00 --> A
-    subgraph A [String Preprocessor]
-        10 --> 11 --> 12
-    end
-    A --> B
-    subgraph B [Definition Substitution]
-        20
-    end
-    B --> C
-    subgraph C [Parser]
-        30 --> 31 --> 39
-    end
-    C --> 99
-```
+![Processing Pipeline](https://mermaid.ink/svg/eyJjb2RlIjoiZmxvd2NoYXJ0IExSXG4gICAgMDBbL3FlbW1ldF9zdHJpbmcvXVxuXG4gICAgMTBbW2V4cGFuZFN0cmluZ1JlcGVhdFN5bnRheF1dXG4gICAgMTFbW2V4cGFuZENoYXJSZXBlYXRTeW50YXhdXVxuICAgIDEyW1tleHBhbmRSYW5nZVN5bnRheF1dXG5cbiAgICAyMFtbc3Vic3RpdHV0ZURlZmluaXRpb25dXVxuICAgIFxuICAgIDMwW1t0b2tlbml6ZUdhdGVTdHJpbmddXVxuICAgIDMxW1twYXJzZUdhdGVUb2tlbl1dXG4gICAgMzlbRmFpbHNhZmUgTWVjaGFuaXNtc11cblxuICAgIDk5Wy9wYXJzZWRfcWVtbWV0X29iamVjdC9dXG5cbiAgICAwMCAtLT4gQVxuICAgIHN1YmdyYXBoIEEgW1N0cmluZyBQcmVwcm9jZXNzb3JdXG4gICAgICAgIDEwIC0tPiAxMSAtLT4gMTJcbiAgICBlbmRcbiAgICBBIC0tPiBCXG4gICAgc3ViZ3JhcGggQiBbRGVmaW5pdGlvbiBTdWJzdGl0dXRpb25dXG4gICAgICAgIDIwXG4gICAgZW5kXG4gICAgQiAtLT4gQ1xuICAgIHN1YmdyYXBoIEMgW1BhcnNlcl1cbiAgICAgICAgMzAgLS0-IDMxIC0tPiAzOVxuICAgIGVuZFxuICAgIEMgLS0-IDk5XG4iLCJtZXJtYWlkIjp7fSwidXBkYXRlRWRpdG9yIjpmYWxzZSwiYXV0b1N5bmMiOnRydWUsInVwZGF0ZURpYWdyYW0iOmZhbHNlfQ)
